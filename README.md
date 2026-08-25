@@ -542,7 +542,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-**Sovereign Ledger** &nbsp;|&nbsp; Department of Computer Science &nbsp;|&nbsp; University of Engineering and Technology, Lahore, Pakistan
+**Sovereign Ledger** &nbsp;|&nbsp; Institute of Ml, AI and CybSec &nbsp;|&nbsp; University of Engineering and Technology, Lahore, Pakistan
 
 *Protecting land rights through the absolute certainty of mathematics.*
 
